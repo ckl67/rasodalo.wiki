@@ -7,6 +7,11 @@ Even if the code will run on a Raspberry, as it will be developed in Python we w
 * [visual studio code](https://code.visualstudio.com/)
 * [Python 3](https://www.python.org/downloads/)
 
+# Setup
+
+Start Windows command prompt then run
+    git clone https://github.com/ckl67/rasodalo.git
+
 # Raspberry 
 
 Using the Legacy version without desktop environment.
