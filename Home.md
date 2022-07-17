@@ -2,7 +2,8 @@ Welcome to the rasodalo wiki!
 
 # Developement environment
 
-* visual studio code (https://code.visualstudio.com/)
+* [git](https://git-scm.com/download/win)
+* [visual studio code](https://code.visualstudio.com/)
 * Pythons 3
 
 # Raspberry 
