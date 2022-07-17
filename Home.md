@@ -2,7 +2,7 @@ Welcome to the rasodalo wiki!
 
 # Developement environment
 
-* visula studio
+* visual studio code (https://code.visualstudio.com/)
 * Pythons 3
 
 # Raspberry 
