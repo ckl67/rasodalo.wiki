@@ -1,10 +1,11 @@
 Welcome to the rasodalo wiki!
 
-# Developement environment
+# Development environment
 
+Even if the code will run on a Raspberry, as it will be developed in Python we will working under Windons 
 * [git](https://git-scm.com/download/win)
 * [visual studio code](https://code.visualstudio.com/)
-* Pythons 3
+* [Python 3](https://www.python.org/downloads/)
 
 # Raspberry 
 
