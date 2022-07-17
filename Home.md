@@ -1,6 +1,11 @@
 Welcome to the rasodalo wiki!
 
-= Raspberry =
+# Developement environment
+
+* visula studio
+* Pythons 3
+
+# Raspberry 
 
 Using the Legacy version without desktop environment.
 Raspberry Pi Imager is the quick and easy way to install Raspberry Pi OS 
